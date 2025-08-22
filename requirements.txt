@@ -1,0 +1,16 @@
+langchain
+python-dotenv
+langchain-community
+bs4
+langchain-text-splitters
+langchain-huggingface
+faiss-cpu
+langchain_chroma
+streamlit 
+langchain-core
+ipykernel
+fastapi
+uvicorn
+langserve
+langchain-groq
+langserve 
